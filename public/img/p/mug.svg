@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="42%" r="78%">
+    <stop offset="0" stop-color="#16233d"/><stop offset="1" stop-color="#080d17"/>
+  </radialGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#05eaff" stop-opacity="0.16"/>
+    <stop offset="0.55" stop-color="#05eaff" stop-opacity="0.05"/>
+    <stop offset="1" stop-color="#05eaff" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+    <path d="M50 0H0V50" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1000" height="1000" fill="url(#bg)"/>
+<rect width="1000" height="1000" fill="url(#grid)"/>
+<circle cx="500" cy="470" r="320" fill="url(#glow)"/>
+<g fill="none" stroke="#e8eef8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.96">
+<path d="M330 350h300v290a90 90 0 0 1-90 90H420a90 90 0 0 1-90-90z" fill="#16243c"/><path d="M630 430h50a80 80 0 0 1 0 160h-50"/><g fill="none" stroke="#05eaff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M410 250c0 30 26 30 26 60M490 250c0 30 26 30 26 60M570 250c0 30 26 30 26 60" stroke-opacity="0.75"/></g>
+</g>
+</svg>

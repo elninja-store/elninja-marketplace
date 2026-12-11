@@ -1,0 +1,12 @@
+{
+  "name": "elninja-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ElNinja - Arabic RTL multi-vendor marketplace (zero dependencies)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed.js --write"
+  },
+  "engines": { "node": ">=18" }
+}
